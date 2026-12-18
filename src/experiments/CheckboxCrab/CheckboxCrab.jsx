@@ -1,4 +1,5 @@
-import { useState } from 'react'
+import { useLayoutEffect, useState } from 'react'
+import { useOutletContext } from 'react-router-dom'
 import s from './CheckboxCrab.module.scss'
 
 const pattern = [
@@ -16,9 +17,17 @@ const pattern = [
 ].join('')
 const initial = Array.from(pattern, (x) => x === '1')
 export default function CheckboxCrab() {
-  const [pixels, setPixels] = useState(initial)
-  const [color, setColor] = useState(null)
+  const drafts = useOutletContext()
+  const [pixels, setPixels] = useState(
+    () => drafts.current.crab?.pixels ?? initial,
+  )
+  const [color, setColor] = useState(() => drafts.current.crab?.color ?? null)
   const [active, setActive] = useState(0)
+
+  useLayoutEffect(() => {
+    drafts.current.crab = { pixels, color }
+  }, [drafts, pixels, color])
+
   function move(e, i) {
     const step = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -17, ArrowDown: 17 }[
       e.key

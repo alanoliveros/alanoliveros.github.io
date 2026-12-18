@@ -1,0 +1,113 @@
+.label {
+  font: var(--mono);
+  text-transform: uppercase;
+}
+.mast {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2vw var(--p);
+  border-bottom: 1px solid;
+  container-type: inline-size;
+  h1 {
+    margin: 0;
+    font-size: 12.3cqw;
+    line-height: 0.84;
+    letter-spacing: -0.075em;
+    white-space: nowrap;
+    font-weight: 600;
+    text-transform: uppercase;
+  }
+  a {
+    display: block;
+    width: 11vw;
+    color: inherit;
+    flex: none;
+  }
+  svg {
+    display: block;
+    width: 100%;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    a {
+      transition: transform 0.4s;
+      &:hover {
+        transform: rotate(45deg);
+      }
+    }
+  }
+}
+.demo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-bottom: 1px solid;
+  > div {
+    padding: var(--p);
+  }
+  > div + div {
+    border-left: 1px solid;
+  }
+  iframe {
+    width: 100%;
+    border: none;
+    display: block;
+  }
+}
+.chapter {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  padding: 2.4vw var(--p);
+  border-bottom: 1px solid;
+  b {
+    font:
+      400 14vw/0.78 'Instrument Sans',
+      Arial;
+    letter-spacing: -0.085em;
+  }
+  h2 {
+    font-size: 8vw;
+    text-transform: uppercase;
+  }
+}
+.entry {
+  align-items: center;
+  padding: 16px var(--p);
+  gap: 16px;
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid;
+  display: grid;
+  grid-template-columns: 10% 1fr 30% auto;
+  font-size: clamp(1.25rem, 3vw, 5rem);
+  letter-spacing: -0.045em;
+  code {
+    letter-spacing: 0;
+  }
+  &:hover,
+  &:focus-visible {
+    background: black;
+    color: white;
+  }
+}
+@media (max-width: 760px) {
+  .demo {
+    grid-template-columns: 100%;
+    > div + div {
+      border: 0;
+      border-top: 1px solid;
+    }
+  }
+  .chapter {
+    padding-block: 25px;
+  }
+  .entry {
+    grid-template-columns: 12% 1fr auto;
+    code:nth-child(3) {
+      display: none;
+    }
+  }
+  .mast {
+    padding-block: 5vw;
+  }
+}

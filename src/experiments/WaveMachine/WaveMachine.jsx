@@ -1,28 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import styles from './Experiments.module.scss'
-
-export function TreasureHunt() {
-  return (
-    <div className={styles.hunt}>
-      <h1>The nesting triangle</h1>
-      <p>Somewhere inside this page is a pearl. Follow the triangles.</p>
-      <details>
-        <summary>Look under the dock</summary>
-        <details>
-          <summary>Lift a slippery rock</summary>
-          <details>
-            <summary>Open the oyster</summary>
-            <pre>{`    .-~~~~~-.
-   (    ◯    )
-    '-------'`}</pre>
-            You found it! Every hiding place is a native{' '}
-            <code>&lt;details&gt;</code> element.
-          </details>
-        </details>
-      </details>
-    </div>
-  )
-}
+import styles from './WaveMachine.module.scss'
 
 function waveAt(i, phase, shape) {
   const sine = Math.sin(i * 0.39 - phase)
@@ -35,7 +12,7 @@ function waveAt(i, phase, shape) {
   return Math.round(50 + 43 * value)
 }
 
-export function WaveMachine() {
+export default function WaveMachine() {
   const bars = useRef(null)
   const phase = useRef(0)
   const [playing, setPlaying] = useState(false)
