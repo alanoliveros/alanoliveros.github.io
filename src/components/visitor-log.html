@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <title>Tide pool</title>
+  <form>
+    <button type="submit" disabled hidden></button>
+    <fieldset>
+      <legend>Tide pool visitor log</legend>
+      <p>
+        <label
+          >Visitor name <input name="visitor" placeholder="A curious human"
+        /></label>
+      </p>
+      <p>
+        <label>Visit date <input type="date" /></label>
+        <label>Shell color <input type="color" value="#0066ff" /></label>
+      </p>
+      <p>
+        <label><input type="checkbox" /> I spotted a checkbox crab.</label>
+      </p>
+      <details>
+        <summary>Open the secret</summary>
+        <p>
+          Even this little triangle comes with HTML. Try closing it with your
+          keyboard.
+        </p>
+      </details>
+      <p>
+        <button type="reset">Reset form</button>
+        <button type="button" popovertarget="note">
+          Read a message in a bottle
+        </button>
+      </p>
+      <div popover id="note">
+        <p>Greetings from the tide pool!</p>
+        <p>I’m a native HTML popover. Press Esc to send me back.</p>
+      </div>
+    </fieldset>
+  </form>
+</html>

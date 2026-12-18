@@ -1,0 +1,33 @@
+.hunt {
+  font:
+    1.3rem/1.5 Georgia,
+    serif;
+  details {
+    margin-left: 5%;
+    padding-left: 12px;
+    border-left: 1px dotted;
+  }
+  pre {
+    color: blue;
+  }
+}
+.wave {
+  display: flex;
+  justify-content: space-between;
+  height: clamp(175px, 28vh, 300px);
+  margin: 24px 0;
+  input {
+    writing-mode: vertical-lr;
+    direction: rtl;
+    min-width: 0;
+    width: 3%;
+    margin: 0;
+  }
+}
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
