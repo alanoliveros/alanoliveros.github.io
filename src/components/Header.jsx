@@ -38,7 +38,7 @@ export default function Header({ home }) {
     <>
       <header className={styles.header}>
         <Link to="/" aria-label="Native Habitat home">
-          <strong>NH✳</strong>
+          <img src="/crab.svg" width="40" height="40" alt="" />
         </Link>
         <nav>
           {home ? (
