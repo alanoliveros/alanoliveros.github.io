@@ -31,8 +31,9 @@
   @media (prefers-reduced-motion: no-preference) {
     a {
       transition: transform 0.4s;
-      &:hover {
-        transform: rotate(45deg);
+      &:hover,
+      &:focus-visible {
+        transform: rotate(-10deg);
       }
     }
   }
@@ -59,11 +60,17 @@
   justify-content: space-between;
   padding: 2.4vw var(--p);
   border-bottom: 1px solid;
-  b {
+  a {
+    color: inherit;
+    text-decoration: none;
     font:
       400 14vw/0.78 'Instrument Sans',
       Arial;
     letter-spacing: -0.085em;
+    &:hover,
+    &:focus-visible {
+      color: #0000ee;
+    }
   }
   h2 {
     font-size: 8vw;
@@ -102,7 +109,7 @@
     padding-block: 25px;
   }
   .entry {
-    grid-template-columns: 12% 1fr auto;
+    grid-template-columns: minmax(4ch, 12%) 1fr auto;
     code:nth-child(3) {
       display: none;
     }

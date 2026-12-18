@@ -53,7 +53,9 @@ function VisitorLog() {
           <br />
           No CSS!
         </h2>
-        <b aria-hidden="true">01</b>
+        <Link to="/#defaults" aria-label="Permalink to browser defaults">
+          #01
+        </Link>
       </div>
       <div className={styles.demo}>
         <div>
@@ -97,8 +99,8 @@ export default function Home() {
           <svg viewBox="0 0 100 100" aria-hidden="true" width="70">
             <path
               stroke="currentColor"
-              strokeWidth="14"
-              d="M50 0V100M0 50H100M15 15L85 85M15 85L85 15"
+              strokeWidth="13"
+              d="M42 3L24 97M76 3L58 97M7 33H99M1 67H93"
             />
           </svg>
         </Link>
@@ -107,7 +109,9 @@ export default function Home() {
       <VisitorLog />
       <section id="experiments">
         <div className={styles.chapter}>
-          <b aria-hidden="true">02</b>
+          <Link to="/#experiments" aria-label="Permalink to experiment index">
+            #02
+          </Link>
           <h2>
             Experiment
             <br />
@@ -116,7 +120,7 @@ export default function Home() {
         </div>
         {exhibits.map(({ to, name, tag }, i) => (
           <Link className={styles.entry} key={to} to={to}>
-            <code>00{i + 1}</code>
+            <code>#{String(i + 1).padStart(3, '0')}</code>
             <span>{name}</span>
             <code>{tag}</code>
             <Arrow direction={to === '/#crab' ? 'up' : 'right'} />

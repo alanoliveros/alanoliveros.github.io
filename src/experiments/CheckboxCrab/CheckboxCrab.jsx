@@ -65,7 +65,7 @@ export default function CheckboxCrab() {
       </div>
       <div className={s.side}>
         <div className={s.bar}>
-          <span>Fig. 01 / Interactive specimen</span>
+          <span>#001 / Interactive specimen</span>
           <code>{'<input type="checkbox">'}</code>
         </div>
         <div className={s.copy}>

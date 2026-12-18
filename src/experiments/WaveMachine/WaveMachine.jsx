@@ -39,7 +39,7 @@ export default function WaveMachine() {
       <h1>The wave machine</h1>
       <p>31 ordinary sliders. Press play, or pause and draw your own wave.</p>
       <fieldset>
-        <legend>Experiment 03 / {'<input type="range">'}</legend>
+        <legend>Experiment #003 / {'<input type="range">'}</legend>
         <div className={styles.wave} ref={bars}>
           {Array.from({ length: 31 }, (_, i) => (
             <input

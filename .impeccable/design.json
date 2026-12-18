@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-18T23:38:15.0301598Z",
+  "title": "Design System: Native Habitat",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Link Blue",
+        "tonalRamp": [
+          "oklch(15% 0.060 264)",
+          "oklch(26% 0.113 264)",
+          "oklch(38% 0.195 264)",
+          "oklch(49% 0.250 264)",
+          "oklch(61% 0.225 264)",
+          "oklch(72% 0.163 264)",
+          "oklch(84% 0.090 264)",
+          "oklch(95% 0.030 264)"
+        ]
+      },
+      "crab": {
+        "role": "primary",
+        "displayName": "Crab Blue",
+        "tonalRamp": [
+          "oklch(15% 0.046 260)",
+          "oklch(26% 0.086 260)",
+          "oklch(38% 0.148 260)",
+          "oklch(49% 0.190 260)",
+          "oklch(61% 0.171 260)",
+          "oklch(72% 0.124 260)",
+          "oklch(84% 0.068 260)",
+          "oklch(95% 0.023 260)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(26% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(49% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(72% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "footer": {
+        "role": "neutral",
+        "displayName": "Footer Ink",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(26% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(49% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(72% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "black": {
+        "role": "neutral",
+        "displayName": "Black",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(26% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(49% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(72% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(26% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(49% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(72% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Single-line masthead"
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Exhibit introductions"
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Experiment names in the index"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Instructions and explanations"
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Navigation, counts, tags and controls"
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "masthead-hash",
+        "value": "transform 0.4s ease",
+        "purpose": "Rotate −10° on hover and visible focus when prefers-reduced-motion is no-preference."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile",
+        "value": "760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "The crab links home. The arrows indicate section jumps.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#/\" aria-label=\"Native Habitat home\"><svg width=\"40\" height=\"40\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\">\n  <title>Native Habitat checkbox crab</title>\n  <g fill=\"#2673ed\">\n    <path d=\"M0 2h1v2h2V2h1v4H3v1h2v2H2V7H1V6H0z\n             M16 2h-1v2h-2V2h-1v4h1v1h-2v2h3V7h1V6h1z\"/>\n    <path d=\"M3 7h1V6h1V4h2v2h2V4h2v2h1v1h1v4h-1v1H4v-1H3z\"/>\n    <path d=\"M0 10h3v1H1v2H0zM2 12h3v1H3v1H2z\n             M16 10h-3v1h2v2h1zM14 12h-3v1h2v1h1z\"/>\n  </g>\n  <path fill=\"white\" d=\"M5 7h2v2H5zM9 7h2v2H9zM7 10h2v1H7z\"/>\n</svg></a><a href=\"#/#experiments\">Experiments <span aria-hidden=\"true\">↓</span></a><a href=\"#/#defaults\">Browser defaults <span aria-hidden=\"true\">↓</span></a></nav>",
+      "css": ".ds-nav{font:500 clamp(.75rem,.84vw,1rem)/1.4 'IBM Plex Mono',monospace;display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:16px;padding:0 clamp(16px,2.25vw,52px);min-height:60px;text-transform:uppercase;border-bottom:1px solid;color:#101010}.ds-nav a{color:inherit;text-decoration:none}.ds-nav a:is(:hover,:focus-visible){text-decoration:underline}.ds-nav svg{display:block}"
+    },
+    {
+      "name": "About",
+      "kind": "button",
+      "refersTo": "about-button",
+      "description": "The header action opens the native dialog on the site.",
+      "html": "<button class=\"ds-about\" type=\"button\">About</button>",
+      "css": ".ds-about{font:500 clamp(.75rem,.84vw,1rem)/1.4 'IBM Plex Mono',monospace;text-transform:uppercase;background:none;border:0;padding:0;cursor:pointer;color:#101010}.ds-about:is(:hover,:focus-visible){text-decoration:underline}"
+    },
+    {
+      "name": "Native reset",
+      "kind": "button",
+      "description": "The visitor log delegates button styling and reset behavior to the browser.",
+      "html": "<form><button type=\"reset\">Reset form</button></form>",
+      "css": ""
+    },
+    {
+      "name": "Visitor name",
+      "kind": "input",
+      "description": "The isolated HTML document uses the browser’s text field.",
+      "html": "<label>Visitor name <input placeholder=\"A curious human\"></label>",
+      "css": ""
+    },
+    {
+      "name": "Disable CSS",
+      "kind": "input",
+      "refersTo": "navigation",
+      "description": "A native checkbox sits beside its uppercase label.",
+      "html": "<label class=\"ds-plain\"><input type=\"checkbox\"> Disable CSS</label>",
+      "css": ".ds-plain{font:500 clamp(.75rem,.84vw,1rem)/1.4 'IBM Plex Mono',monospace;display:inline-block;text-transform:uppercase;cursor:pointer;padding:20px 0 20px clamp(16px,2.25vw,52px);border-left:1px solid}.ds-plain input{vertical-align:middle;margin:0 6px 0 0;cursor:pointer}"
+    },
+    {
+      "name": "Disclosure",
+      "kind": "custom",
+      "refersTo": "disclosure",
+      "description": "Reveal the explanation with a native triangle.",
+      "html": "<details class=\"ds-details\"><summary>How does he work?</summary><p>Each pixel is a checkbox. CSS lines them up in a grid.</p></details>",
+      "css": ".ds-details{font:500 1rem/1.4 'Instrument Sans',Arial,sans-serif;padding:16px clamp(16px,2.25vw,52px);border-top:1px solid}.ds-details summary{color:#0000ee;text-decoration:underline;cursor:pointer;width:fit-content}"
+    },
+    {
+      "name": "Experiment index",
+      "kind": "custom",
+      "refersTo": "index-row",
+      "description": "The entire row is a link. Keyboard focus and hover invert it.",
+      "html": "<a class=\"ds-entry\" href=\"#/experiments/treasure-hunt\"><code>#002</code><span>Treasure hunt</span><code>&lt;details&gt;</code><span aria-hidden=\"true\">→</span></a>",
+      "css": ".ds-entry{display:grid;grid-template-columns:10% 1fr 30% auto;align-items:center;gap:16px;padding:16px clamp(16px,2.25vw,52px);border-bottom:1px solid;color:#101010;font:500 clamp(1.25rem,3vw,5rem)/1.4 'Instrument Sans',Arial,sans-serif;letter-spacing:-.045em;text-decoration:none}.ds-entry code{font:500 clamp(.75rem,.84vw,1rem)/1.4 'IBM Plex Mono',monospace;letter-spacing:0}.ds-entry:is(:hover,:focus-visible){color:white;background:black}@media(max-width:760px){.ds-entry{grid-template-columns:minmax(4ch,12%) 1fr auto}.ds-entry code:nth-child(3){display:none}}"
+    },
+    {
+      "name": "Checkbox crab",
+      "kind": "custom",
+      "description": "Each of the 187 pixels is a native checkbox.",
+      "html": "<div class=\"ds-crab\" role=\"group\" aria-label=\"Checkbox crab\"><input type=\"checkbox\" aria-label=\"Pixel 1\"><input type=\"checkbox\" aria-label=\"Pixel 2\"><input type=\"checkbox\" aria-label=\"Pixel 3\"><input type=\"checkbox\" aria-label=\"Pixel 4\"><input type=\"checkbox\" aria-label=\"Pixel 5\"><input type=\"checkbox\" aria-label=\"Pixel 6\"><input type=\"checkbox\" aria-label=\"Pixel 7\"><input type=\"checkbox\" aria-label=\"Pixel 8\"><input type=\"checkbox\" aria-label=\"Pixel 9\"><input type=\"checkbox\" aria-label=\"Pixel 10\"><input type=\"checkbox\" aria-label=\"Pixel 11\"><input type=\"checkbox\" aria-label=\"Pixel 12\"><input type=\"checkbox\" aria-label=\"Pixel 13\"><input type=\"checkbox\" aria-label=\"Pixel 14\"><input type=\"checkbox\" aria-label=\"Pixel 15\"><input type=\"checkbox\" aria-label=\"Pixel 16\"><input type=\"checkbox\" aria-label=\"Pixel 17\"><input type=\"checkbox\" aria-label=\"Pixel 18\"><input type=\"checkbox\" aria-label=\"Pixel 19\" checked><input type=\"checkbox\" aria-label=\"Pixel 20\"><input type=\"checkbox\" aria-label=\"Pixel 21\" checked><input type=\"checkbox\" aria-label=\"Pixel 22\"><input type=\"checkbox\" aria-label=\"Pixel 23\"><input type=\"checkbox\" aria-label=\"Pixel 24\"><input type=\"checkbox\" aria-label=\"Pixel 25\"><input type=\"checkbox\" aria-label=\"Pixel 26\"><input type=\"checkbox\" aria-label=\"Pixel 27\"><input type=\"checkbox\" aria-label=\"Pixel 28\"><input type=\"checkbox\" aria-label=\"Pixel 29\"><input type=\"checkbox\" aria-label=\"Pixel 30\"><input type=\"checkbox\" aria-label=\"Pixel 31\" checked><input type=\"checkbox\" aria-label=\"Pixel 32\"><input type=\"checkbox\" aria-label=\"Pixel 33\" checked><input type=\"checkbox\" aria-label=\"Pixel 34\"><input type=\"checkbox\" aria-label=\"Pixel 35\" checked><input type=\"checkbox\" aria-label=\"Pixel 36\" checked><input type=\"checkbox\" aria-label=\"Pixel 37\" checked><input type=\"checkbox\" aria-label=\"Pixel 38\" checked><input type=\"checkbox\" aria-label=\"Pixel 39\"><input type=\"checkbox\" aria-label=\"Pixel 40\"><input type=\"checkbox\" aria-label=\"Pixel 41\" checked><input type=\"checkbox\" aria-label=\"Pixel 42\"><input type=\"checkbox\" aria-label=\"Pixel 43\"><input type=\"checkbox\" aria-label=\"Pixel 44\"><input type=\"checkbox\" aria-label=\"Pixel 45\" checked><input type=\"checkbox\" aria-label=\"Pixel 46\"><input type=\"checkbox\" aria-label=\"Pixel 47\"><input type=\"checkbox\" aria-label=\"Pixel 48\" checked><input type=\"checkbox\" aria-label=\"Pixel 49\" checked><input type=\"checkbox\" aria-label=\"Pixel 50\" checked><input type=\"checkbox\" aria-label=\"Pixel 51\" checked><input type=\"checkbox\" aria-label=\"Pixel 52\" checked><input type=\"checkbox\" aria-label=\"Pixel 53\" checked><input type=\"checkbox\" aria-label=\"Pixel 54\" checked><input type=\"checkbox\" aria-label=\"Pixel 55\" checked><input type=\"checkbox\" aria-label=\"Pixel 56\"><input type=\"checkbox\" aria-label=\"Pixel 57\"><input type=\"checkbox\" aria-label=\"Pixel 58\" checked><input type=\"checkbox\" aria-label=\"Pixel 59\"><input type=\"checkbox\" aria-label=\"Pixel 60\"><input type=\"checkbox\" aria-label=\"Pixel 61\"><input type=\"checkbox\" aria-label=\"Pixel 62\" checked><input type=\"checkbox\" aria-label=\"Pixel 63\"><input type=\"checkbox\" aria-label=\"Pixel 64\"><input type=\"checkbox\" aria-label=\"Pixel 65\" checked><input type=\"checkbox\" aria-label=\"Pixel 66\" checked><input type=\"checkbox\" aria-label=\"Pixel 67\" checked><input type=\"checkbox\" aria-label=\"Pixel 68\" checked><input type=\"checkbox\" aria-label=\"Pixel 69\"><input type=\"checkbox\" aria-label=\"Pixel 70\" checked><input type=\"checkbox\" aria-label=\"Pixel 71\" checked><input type=\"checkbox\" aria-label=\"Pixel 72\"><input type=\"checkbox\" aria-label=\"Pixel 73\"><input type=\"checkbox\" aria-label=\"Pixel 74\" checked><input type=\"checkbox\" aria-label=\"Pixel 75\" checked><input type=\"checkbox\" aria-label=\"Pixel 76\" checked><input type=\"checkbox\" aria-label=\"Pixel 77\" checked><input type=\"checkbox\" aria-label=\"Pixel 78\" checked><input type=\"checkbox\" aria-label=\"Pixel 79\" checked><input type=\"checkbox\" aria-label=\"Pixel 80\" checked><input type=\"checkbox\" aria-label=\"Pixel 81\"><input type=\"checkbox\" aria-label=\"Pixel 82\"><input type=\"checkbox\" aria-label=\"Pixel 83\" checked><input type=\"checkbox\" aria-label=\"Pixel 84\" checked><input type=\"checkbox\" aria-label=\"Pixel 85\"><input type=\"checkbox\" aria-label=\"Pixel 86\"><input type=\"checkbox\" aria-label=\"Pixel 87\"><input type=\"checkbox\" aria-label=\"Pixel 88\" checked><input type=\"checkbox\" aria-label=\"Pixel 89\" checked><input type=\"checkbox\" aria-label=\"Pixel 90\" checked><input type=\"checkbox\" aria-label=\"Pixel 91\" checked><input type=\"checkbox\" aria-label=\"Pixel 92\" checked><input type=\"checkbox\" aria-label=\"Pixel 93\" checked><input type=\"checkbox\" aria-label=\"Pixel 94\" checked><input type=\"checkbox\" aria-label=\"Pixel 95\" checked><input type=\"checkbox\" aria-label=\"Pixel 96\" checked><input type=\"checkbox\" aria-label=\"Pixel 97\" checked><input type=\"checkbox\" aria-label=\"Pixel 98\" checked><input type=\"checkbox\" aria-label=\"Pixel 99\" checked><input type=\"checkbox\" aria-label=\"Pixel 100\" checked><input type=\"checkbox\" aria-label=\"Pixel 101\"><input type=\"checkbox\" aria-label=\"Pixel 102\"><input type=\"checkbox\" aria-label=\"Pixel 103\"><input type=\"checkbox\" aria-label=\"Pixel 104\"><input type=\"checkbox\" aria-label=\"Pixel 105\"><input type=\"checkbox\" aria-label=\"Pixel 106\" checked><input type=\"checkbox\" aria-label=\"Pixel 107\" checked><input type=\"checkbox\" aria-label=\"Pixel 108\" checked><input type=\"checkbox\" aria-label=\"Pixel 109\"><input type=\"checkbox\" aria-label=\"Pixel 110\" checked><input type=\"checkbox\" aria-label=\"Pixel 111\" checked><input type=\"checkbox\" aria-label=\"Pixel 112\" checked><input type=\"checkbox\" aria-label=\"Pixel 113\"><input type=\"checkbox\" aria-label=\"Pixel 114\" checked><input type=\"checkbox\" aria-label=\"Pixel 115\" checked><input type=\"checkbox\" aria-label=\"Pixel 116\" checked><input type=\"checkbox\" aria-label=\"Pixel 117\"><input type=\"checkbox\" aria-label=\"Pixel 118\"><input type=\"checkbox\" aria-label=\"Pixel 119\"><input type=\"checkbox\" aria-label=\"Pixel 120\"><input type=\"checkbox\" aria-label=\"Pixel 121\"><input type=\"checkbox\" aria-label=\"Pixel 122\" checked><input type=\"checkbox\" aria-label=\"Pixel 123\" checked><input type=\"checkbox\" aria-label=\"Pixel 124\" checked><input type=\"checkbox\" aria-label=\"Pixel 125\" checked><input type=\"checkbox\" aria-label=\"Pixel 126\" checked><input type=\"checkbox\" aria-label=\"Pixel 127\"><input type=\"checkbox\" aria-label=\"Pixel 128\"><input type=\"checkbox\" aria-label=\"Pixel 129\"><input type=\"checkbox\" aria-label=\"Pixel 130\" checked><input type=\"checkbox\" aria-label=\"Pixel 131\" checked><input type=\"checkbox\" aria-label=\"Pixel 132\" checked><input type=\"checkbox\" aria-label=\"Pixel 133\" checked><input type=\"checkbox\" aria-label=\"Pixel 134\" checked><input type=\"checkbox\" aria-label=\"Pixel 135\"><input type=\"checkbox\" aria-label=\"Pixel 136\"><input type=\"checkbox\" aria-label=\"Pixel 137\"><input type=\"checkbox\" aria-label=\"Pixel 138\" checked><input type=\"checkbox\" aria-label=\"Pixel 139\"><input type=\"checkbox\" aria-label=\"Pixel 140\"><input type=\"checkbox\" aria-label=\"Pixel 141\" checked><input type=\"checkbox\" aria-label=\"Pixel 142\" checked><input type=\"checkbox\" aria-label=\"Pixel 143\" checked><input type=\"checkbox\" aria-label=\"Pixel 144\" checked><input type=\"checkbox\" aria-label=\"Pixel 145\" checked><input type=\"checkbox\" aria-label=\"Pixel 146\" checked><input type=\"checkbox\" aria-label=\"Pixel 147\" checked><input type=\"checkbox\" aria-label=\"Pixel 148\" checked><input type=\"checkbox\" aria-label=\"Pixel 149\" checked><input type=\"checkbox\" aria-label=\"Pixel 150\"><input type=\"checkbox\" aria-label=\"Pixel 151\"><input type=\"checkbox\" aria-label=\"Pixel 152\" checked><input type=\"checkbox\" aria-label=\"Pixel 153\"><input type=\"checkbox\" aria-label=\"Pixel 154\"><input type=\"checkbox\" aria-label=\"Pixel 155\" checked><input type=\"checkbox\" aria-label=\"Pixel 156\"><input type=\"checkbox\" aria-label=\"Pixel 157\" checked><input type=\"checkbox\" aria-label=\"Pixel 158\"><input type=\"checkbox\" aria-label=\"Pixel 159\"><input type=\"checkbox\" aria-label=\"Pixel 160\"><input type=\"checkbox\" aria-label=\"Pixel 161\"><input type=\"checkbox\" aria-label=\"Pixel 162\"><input type=\"checkbox\" aria-label=\"Pixel 163\"><input type=\"checkbox\" aria-label=\"Pixel 164\"><input type=\"checkbox\" aria-label=\"Pixel 165\"><input type=\"checkbox\" aria-label=\"Pixel 166\"><input type=\"checkbox\" aria-label=\"Pixel 167\" checked><input type=\"checkbox\" aria-label=\"Pixel 168\"><input type=\"checkbox\" aria-label=\"Pixel 169\" checked><input type=\"checkbox\" aria-label=\"Pixel 170\"><input type=\"checkbox\" aria-label=\"Pixel 171\"><input type=\"checkbox\" aria-label=\"Pixel 172\"><input type=\"checkbox\" aria-label=\"Pixel 173\"><input type=\"checkbox\" aria-label=\"Pixel 174\" checked><input type=\"checkbox\" aria-label=\"Pixel 175\"><input type=\"checkbox\" aria-label=\"Pixel 176\"><input type=\"checkbox\" aria-label=\"Pixel 177\"><input type=\"checkbox\" aria-label=\"Pixel 178\"><input type=\"checkbox\" aria-label=\"Pixel 179\"><input type=\"checkbox\" aria-label=\"Pixel 180\"><input type=\"checkbox\" aria-label=\"Pixel 181\"><input type=\"checkbox\" aria-label=\"Pixel 182\"><input type=\"checkbox\" aria-label=\"Pixel 183\"><input type=\"checkbox\" aria-label=\"Pixel 184\" checked><input type=\"checkbox\" aria-label=\"Pixel 185\"><input type=\"checkbox\" aria-label=\"Pixel 186\"><input type=\"checkbox\" aria-label=\"Pixel 187\"></div>",
+      "css": ".ds-crab{display:grid;grid-template-columns:repeat(17,minmax(0,1fr));width:min(100%,35vw,55vh);gap:clamp(2px,.28vw,7px)}.ds-crab input{width:100%;aspect-ratio:1;height:auto;margin:0;cursor:pointer}@media(max-width:760px){.ds-crab{width:min(100%,92vw,420px)}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "A browser playground",
+    "overview": "Native Habitat is a browser playground. Keep it informal, surprising and experimental. Invite people to play first and inspect the trick afterward. The visitor sees a crab, clicks a pixel and discovers a familiar checkbox. Use the same sequence for new exhibits. Give the visitor a specific action, then let them open a short explanation.\n\nThe page borrows its scale from a magazine and its labels from the HTML itself. Large headings share a ruled grid with small HTML tags. Keep the writing curious and direct. “Give him longer legs” teaches more here than a list of input features.",
+    "keyCharacteristics": [
+      "Flat editorial layout with familiar browser controls.",
+      "Oversized type alongside compact technical labels.",
+      "Real HTML controls as the illustrations.",
+      "Clickable hashes and arrows with consistent meanings."
+    ],
+    "rules": [
+      {
+        "name": "The Browser Color Rule",
+        "body": "Let the browser paint native control states until the visitor chooses a shell color.",
+        "section": "colors"
+      },
+      {
+        "name": "The Flat Surface Rule",
+        "body": "Separate content with space, rules and contrast. Reserve overlays for native interactions.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the first interaction visible and put the explanation in a disclosure.",
+      "Do preserve visible keyboard focus and give each interactive graphic an accessible name.",
+      "Do check both sides of the mobile breakpoint and try the page with CSS disabled."
+    ],
+    "donts": [
+      "Don’t replace the crab or wave with a screenshot or a canvas.",
+      "Don’t put a centered maximum width around the whole site. Limit prose locally.",
+      "Don’t describe a JavaScript-driven effect as pure HTML. Explain which part the browser supplies."
+    ]
+  }
+}
